@@ -12,6 +12,8 @@ Dirty:              no
 4. make install doesn't seem to respect `SPROKIT_DEFAULT_CLUSTER_PATHS` defined by cmake.  The files don't get copied there.
 5. ran `$ pipeline_runner -S pythread_per_process -p /home/matt/libraries/kwiver/sprokit/pipelines/number_flow.pipe` and got `Exception caught: There is no such process of type 'numbers' in the registry`.
 6. [https://github.com/Kitware/kwiver/blob/master/sprokit/processes/python/kw_print_number_process.py](https://github.com/Kitware/kwiver/blob/master/sprokit/processes/python/kw_print_number_process.py) is a broken link.  I think it should be [https://github.com/Kitware/kwiver/blob/master/sprokit/processes/python/kw_print_number_process.py](https://github.com/Kitware/kwiver/blob/master/sprokit/processes/python/kw_print_number_process.py).
+7. "building kwiver out of the source directory" might be clearer with out=outside for those unfamiliar with the term out-of-source build.
+8.  The section **Running CMake**, **CMake Options**,**Dependencies**, and **Required** seem out of place.  It might make more sense further up near **Building KWIVER**, or maybe I am missing something about the intended flow.  Also, Vital's place in the hierarchy wasn't really clear.
 
 
 
