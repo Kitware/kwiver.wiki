@@ -14,7 +14,4 @@ Dirty:              no
 6. [https://github.com/Kitware/kwiver/blob/master/sprokit/processes/python/kw_print_number_process.py](https://github.com/Kitware/kwiver/blob/master/sprokit/processes/python/kw_print_number_process.py) is a broken link.  I think it should be [https://github.com/Kitware/kwiver/blob/master/sprokit/processes/python/kw_print_number_process.py](https://github.com/Kitware/kwiver/blob/master/sprokit/processes/python/kw_print_number_process.py).
 7. "building kwiver out of the source directory" might be clearer with out=outside for those unfamiliar with the term out-of-source build.
 8.  The section **Running CMake**, **CMake Options**,**Dependencies**, and **Required** seem out of place.  It might make more sense further up near **Building KWIVER**, or maybe I am missing something about the intended flow.  Also, Vital's place in the hierarchy wasn't really clear.
-
-
-
-
+9. [Sprokit](https://github.com/Kitware/kwiver/blob/master/www.sprokit.org) is a broken link.
