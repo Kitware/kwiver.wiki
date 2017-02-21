@@ -7,6 +7,8 @@ Built with sprokit:
 Built from git:     no  
 Git hash:  
 Dirty:              no
+3. https://github.com/Kitware/kwiver/blob/master/kwiver/pipeline_configs/number_flow.pipe is a broken link.  I think it should be https://github.com/Kitware/kwiver/blob/master/sprokit/pipelines/number_flow.pipe
+
 
 
 
