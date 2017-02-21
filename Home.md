@@ -16,3 +16,4 @@ Dirty:              no
 8.  The section **Running CMake**, **CMake Options**,**Dependencies**, and **Required** seem out of place.  It might make more sense further up near **Building KWIVER**, or maybe I am missing something about the intended flow.  Also, Vital's place in the hierarchy wasn't really clear.
 9. [Sprokit](https://github.com/Kitware/kwiver/blob/master/www.sprokit.org) is a broken link.
 10. [".pipe" file is very similar](https://github.com/Kitware/kwiver/blob/master/kwiver/pipeline_configs/number_flow_python.pipe) is a broken link.
+11. No discussion of the [mailing list](http://public.kitware.com/mailman/listinfo/kwiver-users)
