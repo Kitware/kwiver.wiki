@@ -1,10 +1,14 @@
 This page is intended to be a landing pad for questions from new users of KWIVER and the associated answers. It also should provide guidance as to what areas of the documentation are not clear or prominent enough and need bolstering. Questions without a good answer might indicate areas where the infrastructure can be improved. As the questions are intended to be populated by novice users, more-experienced users should feel free to edit and make the language more precise.
 
+
 **Q: Is there a Sprokit-specific assert statement?**
+
 **A**: No
 
 **Q: Why do some processes require algorithms and arrows and others don’t?**
+
 **A**: If a process is relatively simple and the option of selecting different algorithms to accomplish the processing is not needed, the processing can be implemented completely within the process definition. If the process uses only native KWIVER components (i.e., Vital), then it should be implemented undersprokit/processes/core. If the process implementation draws upon an external library (e.g., OpenCV), then the process definition will residue within a different sub-directory under sprokit/processes.
+
 
 **Q: How do you change the level of log output?**
 **A**: The log output for components can be individually controlled from the log4cplus.properties file. At the bottom of the file there are some example entries that control the log level for a specific logging entity.
