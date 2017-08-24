@@ -57,3 +57,7 @@ $ export KWIVER_DEFAULT_LOG_LEVEL=warn
 
 ### Q: If I want to turn off different components defined in a pipe, what is the best way to do that. For example, is there a group comment like /* */?
 **A**: There are no group comments. Only shell style comments. Everything after the # is a comment.
+
+
+### Q: Can I add a dependency on boost/filesystem?
+**A**: We are working toward removing all use of boost in KWIVER. Instead use KWIVERSYS which comes with Vital.  It is a copy of a Kitware standard library called KWSYS that is also used in CMake, VTK, etc. for cross platform system operations, including file paths.
