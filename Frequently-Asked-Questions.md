@@ -1,6 +1,9 @@
 This page is intended to be a landing pad for questions from new users of KWIVER and the associated answers. It also should provide guidance as to what areas of the documentation are not clear or prominent enough and need bolstering. Questions without a good answer might indicate areas where the infrastructure can be improved. As the questions are intended to be populated by novice users, more-experienced users should feel free to edit and make the language more precise.
 
 
+### Q: What is the guidance and LOG_DEBUG versus LOG_TRACE. How prolifically should LOG_TRACE be used?
+
+
 ### Q: Is there a Sprokit-specific assert statement?
 **A**: No
 
