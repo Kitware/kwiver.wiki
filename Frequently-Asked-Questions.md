@@ -69,7 +69,7 @@ $ export KWIVER_DEFAULT_LOG_LEVEL=warn
 ### Q: How can a process accept more than one input image?
 **A**: When defining inputs with `declare_input_port_using_trait`, you cannot use the same trait on more than one input port. For convenience, a number of commonly used traits are defined in `sprokit/processes/kwiver_type_traits.h`, including one for an image with concrete C++ type kwiver::vital::image_container_sptr. If you include that header in your process, you can define two new traits,
 
-    create_port_trait( image1, image, "Mask image" );
-    create_port_trait( image2, image, "Mask image" );
+    create_port_trait( image1, image, "First image" );
+    create_port_trait( image2, image, "Second image" );
 
 to use to accept two different images.
