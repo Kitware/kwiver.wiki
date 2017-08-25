@@ -64,3 +64,12 @@ $ export KWIVER_DEFAULT_LOG_LEVEL=warn
 
 ### Q: Can I add a dependency on boost/filesystem?
 **A**: We are working toward removing all use of boost in KWIVER. Instead use KWIVERSYS which comes with Vital.  It is a copy of a Kitware standard library called KWSYS that is also used in CMake, VTK, etc. for cross platform system operations, including file paths.
+
+
+### Q: How can a process accept more than one input image?
+**A**: When defining inputs with `declare_input_port_using_trait`, you cannot use the same trait on more than one input port. For convenience, a number of commonly used traits are defined in `sprokit/processes/kwiver_type_traits.h`, including one for an image with concrete C++ type kwiver::vital::image_container_sptr. If you include that header in your process, you can define two new traits,
+
+    create_port_trait( image1, image, "Mask image" );
+    create_port_trait( image2, image, "Mask image" );
+
+to use to accept two different images.
