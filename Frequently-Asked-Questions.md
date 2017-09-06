@@ -73,3 +73,9 @@ $ export KWIVER_DEFAULT_LOG_LEVEL=warn
     create_port_trait( image2, image, "Second image" );
 
 to use to accept two different images.
+
+
+### Q: Can I commit data files (e.g., images and videos) to the repository for use in testing and examples?
+**A**: Testing data is always an issue.  We generally don’t want to check in any videos or other large files.  The code repository should stay small to keep git cloning times fast.  One small image is okay.  Also, if the unit test will run on the dashboard, we try to keep those small so they run in under 10 seconds or so.
+
+There is value in longer tests on larger data too.  We don’t have any infrastructure setup in KWIVER for that yet.  We may create a separate repository for large data files that can be optionally checked out.
