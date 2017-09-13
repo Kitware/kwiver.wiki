@@ -24,10 +24,11 @@ sets all vital.* loggers to only display warnings or worse. The output level for
 log4cplus.logger.vital.foo=DEBUG
 
 If you are not using one of the recommended logger back ends, the build-in logger can have its level adjusted with an environment variable
-Set KWIVER_DEFAULT_LOG_LEVEL as such
-$ export KWIVER_DEFAULT_LOG_LEVEL=trace
-$ export KWIVER_DEFAULT_LOG_LEVEL=debug
-$ export KWIVER_DEFAULT_LOG_LEVEL=warn
+Set KWIVER_DEFAULT_LOG_LEVEL as such:
+
+    $ export KWIVER_DEFAULT_LOG_LEVEL=trace
+    $ export KWIVER_DEFAULT_LOG_LEVEL=debug
+    $ export KWIVER_DEFAULT_LOG_LEVEL=warn
 
 
 ### Q: What is edge capacity?
